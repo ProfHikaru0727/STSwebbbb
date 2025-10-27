@@ -1,0 +1,127 @@
+@media (max-width:801px){
+    .logo{
+        font-size: 1.5rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;        
+    }
+
+    .nav a{
+        font-size: 1rem;
+    }
+
+    .hero-banner{
+        text-align: center;
+    }
+
+    .container-hero{
+        padding: 1rem;
+    }
+
+    .hero-img{
+        display: none;
+    }
+
+    .topics{
+        width: 37%;
+    }
+
+    .about p{
+        font-size: 1rem;
+    }
+}
+
+@media (max-width:701px){
+    .container.head{
+        padding: 1rem 2rem;
+    }
+
+    .hero-banner h2{
+        font-size: 3rem;
+    }
+}
+
+@media (max-width:601px){
+    #references h3{
+        font-size: 1.2rem;
+    }
+
+    #references ul li a{
+        white-space: wrap;
+    }
+
+    .topics nav{
+        padding-top:0.5rem;
+    }
+    .topics{
+        width: 100%;
+    }
+
+    .topics nav ul li a{
+        font-size: 1rem;
+    }
+}
+
+@media (max-width:501px){
+    .hero-banner h2{
+        font-size: 2rem;
+    }
+    .topics nav{
+        padding-top:0;
+    }
+    #references a{
+        font-size: 0.8rem;
+    }
+    .topics{
+        width: 100%;
+    }
+
+    .topics nav ul li a{
+        font-size: 1rem;
+    }
+}
+
+@media (max-width:410px){
+    
+    .topics{
+        width: 100%;
+    }
+
+    .topics nav ul li a{
+        font-size: 1rem;
+    }
+
+    .hero-banner h2{
+        font-size: 1.8rem;
+    }
+
+    #references a{
+        font-size: 0.7rem;
+    }
+
+    .logo{
+        font-size: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;        
+    }
+
+     .nav a{
+        font-size: 0.8rem;
+    }
+
+    .nav button{
+        font-size: 0.8rem;
+    }
+
+    .container-cards .card .cards h3{
+        font-size: 1.5rem;
+    }
+
+    .container-cards .card .cards p{
+        font-size: 1rem;
+    }
+
+}
